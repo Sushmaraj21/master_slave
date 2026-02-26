@@ -3,7 +3,7 @@ pipeline {
 
     environment {
         DOCKERHUB_USERNAME = 'sakit333'
-        DOCKER_IMAGE = 'webapp'
+        DOCKER_IMAGE = 'webapp ./jenkins_project'
         DOCKERHUB_REPO = 'zepto-brocode'
         VERSION = '$BUILD_ID'
         CONTAINER_NAME = 'app'
